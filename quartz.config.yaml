@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: firenneon.org
+  baseUrl: www.firenneon.org
   ignorePatterns:
     - Excalidraw/Scripts
     - Excalidraw//scripts
