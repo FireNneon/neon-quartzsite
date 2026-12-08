@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"143d678e1ec5710e","type":"text","text":"Modem","x":-300,"y":-179,"width":120,"height":60},
+		{"id":"2917735fef36c067","type":"text","text":"Switch","x":-140,"y":-177,"width":100,"height":55},
+		{"id":"fe8fb6dedfcdae72","type":"text","text":"OPNsense (Protectli VP1410)","x":0,"y":-179,"width":260,"height":60},
+		{"id":"75342244ab7a3934","type":"text","text":"3x Tp-Link Deco XE75 (AP)","x":300,"y":-179,"width":250,"height":60},
+		{"id":"0d18e64d33385c2a","type":"text","text":"Devices","x":620,"y":-174,"width":122,"height":50}
+	],
+	"edges":[
+		{"id":"8c1eb045169c1f89","fromNode":"143d678e1ec5710e","fromSide":"right","toNode":"2917735fef36c067","toSide":"left"},
+		{"id":"dcfc50149b0319c0","fromNode":"2917735fef36c067","fromSide":"right","toNode":"fe8fb6dedfcdae72","toSide":"left"},
+		{"id":"191acba3d24aab8d","fromNode":"fe8fb6dedfcdae72","fromSide":"right","toNode":"75342244ab7a3934","toSide":"left"},
+		{"id":"19db95eebc69198b","fromNode":"75342244ab7a3934","fromSide":"right","toNode":"0d18e64d33385c2a","toSide":"left"}
+	]
+}

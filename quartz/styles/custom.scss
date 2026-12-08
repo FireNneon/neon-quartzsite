@@ -1,3 +1,52 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+footer > p:first-of-type {
+  display: none;
+}
+
+footer > p:nth-of-type(2) {
+  border-top: 1px dashed currentColor;
+  border-bottom: 1px dashed currentColor;
+  padding: 0.5rem 0;
+}
+
+footer > ul {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  row-gap: 0;
+  margin-top: 0.5rem;
+}
+
+footer > ul::before {
+  content: "Personal Links:";
+  flex-basis: 100%;
+}
+
+
+@media (min-width: 1200px) {
+    header .explorer {
+            // hide the "Explorer ⌄" toggle
+        & > button {
+            display: none;
+        }
+
+            // lay the top-level items out in a row
+        & .explorer-ul {
+            display: flex;
+            flex-direction: row;
+            gap: 1rem;
+        }
+        
+    }
+    header .nav-file-title {
+        font-size: 16px;
+    }
+}
+
+@layer quartz-base {
+    @media (min-width: 1200px) {
+        header .nav-file-title {
+            padding-inline: 10px !important;
+        }
+    }
+}

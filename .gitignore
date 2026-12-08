@@ -12,3 +12,7 @@ replit.nix
 .quartz/
 quartz/cli/tui/dist/
 .turbo/
+./content/Personal
+/content/Personal
+./content/personal
+/content/personal

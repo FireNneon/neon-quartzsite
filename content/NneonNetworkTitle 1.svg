@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1024"
+   height="200"
+   viewBox="0 0 270.93333 52.916666"
+   version="1.1"
+   id="svg1"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient75">
+      <stop
+         style="stop-color:#00ffd1;stop-opacity:1;"
+         offset="0.52506173"
+         id="stop74" />
+      <stop
+         style="stop-color:#0085ff;stop-opacity:1;"
+         offset="0.78258252"
+         id="stop75" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient70">
+      <stop
+         style="stop-color:#8be2de;stop-opacity:1;"
+         offset="0"
+         id="stop69" />
+      <stop
+         style="stop-color:#7b56ff;stop-opacity:1;"
+         offset="1"
+         id="stop70" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient2">
+      <stop
+         style="stop-color:#00d1ff;stop-opacity:1;"
+         offset="0.37774029"
+         id="stop3" />
+      <stop
+         style="stop-color:#005cc0;stop-opacity:1;"
+         offset="0.56829679"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       id="swatch224">
+      <stop
+         style="stop-color:#0061f5;stop-opacity:1;"
+         offset="0"
+         id="stop225" />
+    </linearGradient>
+    <linearGradient
+       id="swatch194">
+      <stop
+         style="stop-color:#88ff61;stop-opacity:1;"
+         offset="0"
+         id="stop194" />
+    </linearGradient>
+    <linearGradient
+       xlink:href="#linearGradient2"
+       id="linearGradient3"
+       x1="135.46667"
+       y1="38.339622"
+       x2="135.46667"
+       y2="232.59369"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.86017008,0,0,0.86017008,45.548309,14.61579)" />
+    <filter
+       style="color-interpolation-filters:sRGB"
+       id="filter13" />
+    <filter
+       style="color-interpolation-filters:sRGB"
+       id="filter14"
+       x="-0.37433404"
+       y="-3.176079"
+       width="1.9046406"
+       height="8.6755238">
+      <feOffset
+         dy="3"
+         dx="3"
+         id="feOffset14" />
+      <feGaussianBlur
+         stdDeviation="3"
+         result="blur"
+         id="feGaussianBlur14" />
+      <feFlood
+         flood-color="rgb(0,0,0)"
+         flood-opacity="1"
+         result="flood"
+         id="feFlood14" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite"
+         id="feComposite14" />
+      <feBlend
+         in="blur"
+         in2="composite"
+         mode="normal"
+         id="feBlend14" />
+    </filter>
+    <linearGradient
+       xlink:href="#linearGradient70"
+       id="linearGradient69"
+       x1="180.96455"
+       y1="65.869392"
+       x2="179.2506"
+       y2="162.07463"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       xlink:href="#linearGradient75"
+       id="linearGradient74"
+       x1="172.39481"
+       y1="99.134857"
+       x2="172.39481"
+       y2="121.34333"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.86017033,0,0,0.86017038,55.995728,11.889109)" />
+    <filter
+       style="color-interpolation-filters:sRGB"
+       id="filter167"
+       x="-0.030887383"
+       y="-0.10670186"
+       width="1.0617748"
+       height="1.2134037">
+      <feTurbulence
+         baseFrequency="0.09"
+         numOctaves="5"
+         type="fractalNoise"
+         result="result6"
+         id="feTurbulence166" />
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 4.9 -2.9 "
+         result="result5"
+         in="result6"
+         id="feColorMatrix166" />
+      <feComposite
+         in2="result5"
+         operator="in"
+         in="SourceGraphic"
+         id="feComposite166" />
+      <feMorphology
+         result="result3"
+         radius="6"
+         operator="dilate"
+         id="feMorphology166" />
+      <feTurbulence
+         baseFrequency="0.2"
+         numOctaves="1"
+         type="fractalNoise"
+         result="result91"
+         id="feTurbulence167" />
+      <feDisplacementMap
+         result="result4"
+         scale="15"
+         yChannelSelector="G"
+         xChannelSelector="R"
+         in="result3"
+         in2="result91"
+         id="feDisplacementMap167" />
+      <feComposite
+         in2="result4"
+         operator="arithmetic"
+         result="result2"
+         k1="0.5"
+         k3="1"
+         id="feComposite167"
+         k2="0"
+         k4="0" />
+      <feConvolveMatrix
+         order="3 3"
+         kernelMatrix="1 0 0 0 2 0 0 0 -1 "
+         targetX="0"
+         targetY="0"
+         divisor="1.5"
+         edgeMode="duplicate"
+         in="result2"
+         id="feConvolveMatrix167" />
+    </filter>
+  </defs>
+  <g
+     id="layer1"
+     transform="translate(-30.560599,-104.68176)">
+    <rect
+       style="fill:#003692;fill-opacity:1;stroke-width:0.241482"
+       id="rect1"
+       width="172.15457"
+       height="52.853714"
+       x="75.995407"
+       y="104.71323" />
+    <rect
+       style="fill:url(#linearGradient3);stroke-width:0.227569"
+       id="rect2"
+       width="167.09146"
+       height="48.368599"
+       x="78.527008"
+       y="106.9558" />
+    <rect
+       style="opacity:0.203518;fill:#000080;stroke-width:0.264583;filter:url(#filter167)"
+       id="rect149"
+       width="194.25407"
+       height="56.231445"
+       x="38.33963"
+       y="107.35094"
+       transform="matrix(0.86017004,0,0,0.70067793,45.548303,36.221595)" />
+    <ellipse
+       style="fill:#003692;fill-opacity:1;stroke-width:0.227161"
+       id="path3"
+       cx="76.782188"
+       cy="131.14009"
+       rx="4.9465346"
+       ry="26.399357" />
+    <ellipse
+       style="fill:#003692;fill-opacity:1;stroke-width:0.227709"
+       id="ellipse3"
+       cx="-248.52145"
+       cy="-119.38877"
+       rx="4.9559269"
+       ry="26.479862"
+       transform="matrix(-0.99888143,-0.04728517,-9.4532807e-4,-0.99999955,0,0)" />
+    <ellipse
+       style="display:inline;opacity:0.404523;fill:#00d4aa;fill-opacity:1;stroke-width:0.227569"
+       id="path191"
+       cx="248.9919"
+       cy="131.14009"
+       rx="2.0492783"
+       ry="18.726171" />
+    <ellipse
+       style="opacity:0.404523;fill:#00d4aa;fill-opacity:1;stroke-width:0.227569"
+       id="path192"
+       cx="76.287506"
+       cy="131.14009"
+       rx="2.0492783"
+       ry="21.34079" />
+  </g>
+  <g
+     id="layer2"
+     transform="translate(-30.560599,-104.68176)">
+    <text
+       xml:space="preserve"
+       style="font-size:24.28px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#3b4453;fill-opacity:1;stroke-width:2.02325"
+       x="107.48169"
+       y="115.72415"
+       id="text4"
+       transform="scale(0.81342404,1.2293711)"><tspan
+         id="tspan4"
+         style="fill:#3b4453;fill-opacity:1;stroke-width:2.02325"
+         x="107.48169"
+         y="115.72415">NneonNetwork</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:24.28px;writing-mode:lr-tb;direction:ltr;display:inline;fill:url(#linearGradient74);fill-opacity:1;stroke-width:2.02325"
+       x="109.72002"
+       y="115.72415"
+       id="text1"
+       transform="scale(0.81342404,1.2293711)"><tspan
+         id="tspan1"
+         style="fill:url(#linearGradient74);fill-opacity:1;stroke-width:2.02325"
+         x="109.72002"
+         y="115.72415">NneonNetwork</tspan></text>
+  </g>
+</svg>
