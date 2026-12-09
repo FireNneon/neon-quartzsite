@@ -1,10 +1,13 @@
 ---
-title: 1 | Home
+publish: true
 aliases:
   - index.md
+title: 1 | Home
 draft: "false"
-publish: "true"
+created: 2026-12-05T05:36:54.137Z
+modified: 2026-12-09T01:19:01.305Z
 ---
+
 Welcome! :] 
 ---
 I'm Harold. Greetings :]

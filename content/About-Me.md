@@ -1,8 +1,11 @@
 ---
+publish: true
 title: 2 | About Me
 draft: "false"
-publish: "true"
+created: 2026-06-04T04:23:46.893Z
+modified: 2026-12-09T01:50:21.322Z
 ---
+
 ![[Profile Picture V7.png]] 
 
 
