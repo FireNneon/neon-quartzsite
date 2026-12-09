@@ -3,14 +3,15 @@ title: 1 | Home
 aliases:
   - index.md
 draft: "false"
+publish: "true"
 ---
 Welcome! :] 
 ---
 I'm Harold. Greetings :]
 
-This is my Portfolio and my corner of the internet :] the Images below are a glimpse into my [[Lab | Lab (Homelab)]], I enjoy being secure online and playing  video games. 
+This is my Portfolio and my corner of the internet :] the Images below are a glimpse into my [[index| Lab (Homelab)]], I enjoy being secure online and playing  video games. 
 
-If I'm not gaming I'm deep into administrating my [[Lab]], which is my way to learn and grow to land a job in system administration.
+If I'm not gaming I'm deep into administrating my [[index]], which is my way to learn and grow to land a job in system administration.
 
 Below you can find out places I recommend checking out next & Overview of My Lab.
 
@@ -39,12 +40,13 @@ Below you can find out places I recommend checking out next & Overview of My Lab
 
 | Deeper dive on me? | More technical overview of my Lab? |
 | ------------------ | ---------------------------------- |
-| [[About-Me]]       | [[Lab]]                            |
+| [[About-Me]]       | [[index]]                            |
 ## Contact me?
 
 |                                     |                         |
 | ----------------------------------- | ----------------------- |
 | <font color="#4f81bd">Email</font>: | contactme@firenneon.org |
+|                                     |                         |
 ## Credits
  Theme: [Neon Alley by James S Pearson](https://github.com/james-s-pearson/neon-alle) 
  Static Site tool: [Quartz](https://quartz.jzhao.xyz/ )

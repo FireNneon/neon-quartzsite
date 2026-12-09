@@ -1,6 +1,7 @@
 ---
 title: 4 | Projects
-draft: "true"
+draft: "false"
+publish: "false"
 ---
 # Current
 # Future

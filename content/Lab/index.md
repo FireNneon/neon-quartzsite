@@ -1,6 +1,7 @@
 ---
 title: 3 | Lab
 draft: "false"
+publish: "false"
 ---
 
 ***
@@ -15,46 +16,7 @@ draft: "false"
 | --------------------------- | ---- |
 | [[#^c5c5b6\|Network-Layer]] |      |
 | [[#^230a58\| Hardware]]     |      |
- 
-# Network Layer
 
-As of now, my Network Consists of 3x Tp-Link Deco XE75, and A Protectli-VP1410 with OPNsense. 
-
-![[Network-path 2026-06-04 19.08.53.excalidraw.svg|Network Path]]
-## Devices
-### Tp-Link Deco XE75:
-
-Configured to be in AP mode so then I don't get NAT issues with OPNsense.
-
-
-
-### Protectli VP1410 
-Installed With OPNsense
-%%  
-##### OPNsense
-###### Firewall
-
-###### Services
-
----
-# Host Layer
-##### Network 
-##### Firewall
-
-##### Services
-# Infra Layer
-##### Network 
-##### Firewall
-##### Services
-# App Layer
-##### Network 
-##### Firewall
-##### Services
-##### GameServer VM
-
-
-
-%%
 # Hardware
 
 
@@ -69,7 +31,7 @@ Installed With OPNsense
 | HDD 2            | [Western Digital Red Plus 4 TB 3.5" 5400 RPM Internal Hard Drive](https://pcpartpicker.com/product/xBstt6/western-digital-red-plus-4-tb-35-5400-rpm-internal-hard-drive-wd40efpx)                                  |
 | Case             | [Fractal Design Define 7 Compact ATX Mid Tower Case](https://pcpartpicker.com/product/xmH8TW/fractal-design-define-7-compact-atx-mid-tower-case-fd-c-def7c-01)                                                     |
 | Power Supply     | [be quiet! Pure Power 12 M 750 W 80+ Gold Certified Fully Modular ATX Power Supply](https://pcpartpicker.com/product/Yp9wrH/be-quiet-pure-power-12-m-750-w-80-gold-certified-fully-modular-atx-power-supply-bn504) |
-| Operating System | [Proxmox](https://www.proxmox.com/en/)                                                                                                                                                                             |
+| Operating System | [Proxmox VE](https://www.proxmox.com/en/)                                                                                                                                                                          |
 | **Network Gear** | **Item**                                                                                                                                                                                                           |
 | Mesh System      | TP-Link Deco XE75 (x3)                                                                                                                                                                                             |
 | Router           | Protectli VP1410                                                                                                                                                                                                   |

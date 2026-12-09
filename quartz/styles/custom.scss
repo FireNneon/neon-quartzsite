@@ -35,18 +35,37 @@ footer > ul::before {
             display: flex;
             flex-direction: row;
             gap: 1rem;
+            align-items: center;
         }
-        
+        & .folder-outer {
+            display: none;
+        }
+
+        & .folder-icon svg {
+            opacity: 0;
+        }
+
     }
-    header .nav-file-title {
+    
+    header .nav-file-title, header .nav-folder-title {
         font-size: 16px;
     }
+    
+    header .folder-button {
+    position: relative;
+    top: 2px;
+}
 }
 
 @layer quartz-base {
     @media (min-width: 1200px) {
-        header .nav-file-title {
+        header .nav-file-title,
+        header .nav-folder-title {
+            height: 28.8px !important;
+            min-height: 0 !important;
+            padding-block: 0 !important;
             padding-inline: 10px !important;
+            align-items: center !important;
         }
     }
 }
