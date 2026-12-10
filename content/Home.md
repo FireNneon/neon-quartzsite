@@ -40,7 +40,7 @@ Below you can find places I recommend checking out next & Overview of My Lab.
 
 | Deeper dive on me? | More technical overview of my Lab? |
 | ------------------ | ---------------------------------- |
-| [[About-Me]]       | [[Lab/index]]                            |
+| [[About-Me]]       | [[Lab/index\| Lab]]                |
 ## Contact me?
 
 |                                     |                         |
