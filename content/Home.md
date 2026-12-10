@@ -13,7 +13,7 @@ This is my Portfolio and my corner of the internet :] the Images below are a gli
 
 If I'm not gaming I'm deep into administrating my [[Lab/index|Lab]], which is my way to learn and grow to land a job in system administration.
 
-Below you can find out places I recommend checking out next & Overview of My Lab.
+Below you can find places I recommend checking out next & Overview of My Lab.
 
 ---
 
