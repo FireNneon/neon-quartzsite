@@ -6,6 +6,12 @@
       <description>Last 10 notes on Harold-B</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>1 | Home</title>
+    <link>https://www.firenneon.org/home</link>
+    <guid>https://www.firenneon.org/home</guid>
+    <description><![CDATA[ Welcome! :] I’m Harold. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 01:29:50 GMT</pubDate>
+  </item><item>
     <title>3 | Lab</title>
     <link>https://www.firenneon.org/lab/</link>
     <guid>https://www.firenneon.org/lab/</guid>
@@ -35,12 +41,6 @@
     <guid>https://www.firenneon.org/lab/incidents/2026-12-remote-access-lockout</guid>
     <description><![CDATA[ Context I went on Vacation and beforehand made sure my laptop was ready to remotely access my infrastructure, so then I could Update, patch, and manage while away. ]]></description>
     <pubDate>Thu, 10 Dec 2026 00:52:21 GMT</pubDate>
-  </item><item>
-    <title>1 | Home</title>
-    <link>https://www.firenneon.org/home</link>
-    <guid>https://www.firenneon.org/home</guid>
-    <description><![CDATA[ Welcome! :] I’m Harold. ]]></description>
-    <pubDate>Wed, 09 Dec 2026 07:12:05 GMT</pubDate>
   </item><item>
     <title>APPS</title>
     <link>https://www.firenneon.org/lab/apps</link>
