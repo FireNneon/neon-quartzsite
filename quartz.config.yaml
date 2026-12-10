@@ -118,7 +118,7 @@ plugins:
       mode: dark
       styleSettings: ./style-settings.json
   - source: "@quartz-community/explicit-publish"
-    enabled: true
+    enabled: false
   - source: "@quartz-community/unlisted-pages"
     enabled: true
     options: {}
@@ -156,7 +156,7 @@ plugins:
   - source: "@quartz-community/content-page"
     enabled: true
   - source: "@quartz-community/folder-page"
-    enabled: true
+    enabled: false
   - source: "@quartz-community/tag-page"
     enabled: true
   - source: "@quartz-community/explorer"

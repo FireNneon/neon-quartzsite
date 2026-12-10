@@ -1,7 +1,7 @@
 ---
 title: 3 | Lab
 draft: "false"
-publish: "false"
+publish: "true"
 ---
 
 ***
@@ -9,13 +9,15 @@ publish: "false"
 
 ---
 
-##### Work in Progress
 # Overview
 
-| Infra                       | Apps |
-| --------------------------- | ---- |
-| [[#^c5c5b6\|Network-Layer]] |      |
-| [[#^230a58\| Hardware]]     |      |
+|                                       |                                                |
+| ------------------------------------- | ---------------------------------------------- |
+| [[Lab/Incidents/index.md\|Incidents]] | The list of  Incidents  - issues and solutions |
+| [[Network]]                           |                                                |
+| [[Host]]                              |                                                |
+| [[infra]]                             |                                                |
+| [[Apps]]                              |                                                |
 
 # Hardware
 

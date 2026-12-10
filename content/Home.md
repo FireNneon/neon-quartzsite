@@ -9,9 +9,9 @@ Welcome! :]
 ---
 I'm Harold. Greetings :]
 
-This is my Portfolio and my corner of the internet :] the Images below are a glimpse into my [[index| Lab (Homelab)]], I enjoy being secure online and playing  video games. 
+This is my Portfolio and my corner of the internet :] the Images below are a glimpse into my [[Lab/index| Lab (Homelab)]], I enjoy being secure online and playing  video games. 
 
-If I'm not gaming I'm deep into administrating my [[index]], which is my way to learn and grow to land a job in system administration.
+If I'm not gaming I'm deep into administrating my [[Lab/index]], which is my way to learn and grow to land a job in system administration.
 
 Below you can find out places I recommend checking out next & Overview of My Lab.
 
@@ -40,7 +40,7 @@ Below you can find out places I recommend checking out next & Overview of My Lab
 
 | Deeper dive on me? | More technical overview of my Lab? |
 | ------------------ | ---------------------------------- |
-| [[About-Me]]       | [[index]]                            |
+| [[About-Me]]       | [[Lab/index]]                            |
 ## Contact me?
 
 |                                     |                         |

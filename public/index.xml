@@ -10,19 +10,61 @@
     <link>https://www.firenneon.org/about-me</link>
     <guid>https://www.firenneon.org/about-me</guid>
     <description><![CDATA[  My name is Harold Buchanan Online I go by FireNneon (Fire-Neon). In my free time I play video games, and self host in my Lab (Homelab). ]]></description>
-    <pubDate>Wed, 09 Dec 2026 01:50:21 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 01:21:40 GMT</pubDate>
+  </item><item>
+    <title>3 | Lab</title>
+    <link>https://www.firenneon.org/lab/</link>
+    <guid>https://www.firenneon.org/lab/</guid>
+    <description><![CDATA[  Overview Incidents The list of Incidents - issues and solutions Network Host infra Apps Hardware Hardware Item CPU AMD Ryzen 5 7600X 4.7 GHz 6-Core Processor CPU Cooler Thermalright Peerless Assassin 120 SE 66.17 CFM CPU Cooler Motherboard MSI PRO B650M-A WIFI Micro ATX AM5 Motherboard Memory G.Ski... ]]></description>
+    <pubDate>Thu, 10 Dec 2026 01:18:43 GMT</pubDate>
+  </item><item>
+    <title>Network</title>
+    <link>https://www.firenneon.org/lab/network</link>
+    <guid>https://www.firenneon.org/lab/network</guid>
+    <description><![CDATA[ As of now, my Network Consists of 3x Tp-Link Deco XE75, and A Protectli-VP1410 with OPNsense. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 01:16:56 GMT</pubDate>
+  </item><item>
+    <title>Incidents</title>
+    <link>https://www.firenneon.org/lab/incidents/</link>
+    <guid>https://www.firenneon.org/lab/incidents/</guid>
+    <description><![CDATA[ Table of Context This lists links and dates of Issues I’ve had with my Homelab, some issues I’ve had we lost to time, mostly the early days of my Homelab, sadly. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 01:16:43 GMT</pubDate>
+  </item><item>
+    <title>2026-12 Remote access lockout</title>
+    <link>https://www.firenneon.org/lab/incidents/2026-12-remote-access-lockout</link>
+    <guid>https://www.firenneon.org/lab/incidents/2026-12-remote-access-lockout</guid>
+    <description><![CDATA[ Context I went on Vacation and beforehand made sure my laptop was ready to remotely access my infrastructure, so then I could Update, patch, and manage while away. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 00:52:21 GMT</pubDate>
   </item><item>
     <title>1 | Home</title>
     <link>https://www.firenneon.org/home</link>
     <guid>https://www.firenneon.org/home</guid>
     <description><![CDATA[ Welcome! :] I’m Harold. ]]></description>
-    <pubDate>Wed, 09 Dec 2026 01:19:01 GMT</pubDate>
+    <pubDate>Wed, 09 Dec 2026 07:12:05 GMT</pubDate>
   </item><item>
-    <title>Tag Index</title>
-    <link>https://www.firenneon.org/tags/</link>
-    <guid>https://www.firenneon.org/tags/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 09 Dec 2026 06:49:19 GMT</pubDate>
+    <title>APPS</title>
+    <link>https://www.firenneon.org/lab/apps</link>
+    <guid>https://www.firenneon.org/lab/apps</guid>
+    <description><![CDATA[ APPS VM Network Firewall Services GameServer VM. ]]></description>
+    <pubDate>Wed, 09 Dec 2026 01:46:10 GMT</pubDate>
+  </item><item>
+    <title>Infra</title>
+    <link>https://www.firenneon.org/lab/infra</link>
+    <guid>https://www.firenneon.org/lab/infra</guid>
+    <description><![CDATA[ Network Firewall Services. ]]></description>
+    <pubDate>Wed, 09 Dec 2026 01:32:31 GMT</pubDate>
+  </item><item>
+    <title>Host</title>
+    <link>https://www.firenneon.org/lab/host</link>
+    <guid>https://www.firenneon.org/lab/host</guid>
+    <description><![CDATA[ Network Firewall Services. ]]></description>
+    <pubDate>Wed, 09 Dec 2026 01:32:24 GMT</pubDate>
+  </item><item>
+    <title>4 | Projects</title>
+    <link>https://www.firenneon.org/projects</link>
+    <guid>https://www.firenneon.org/projects</guid>
+    <description><![CDATA[ Current Future. ]]></description>
+    <pubDate>Wed, 09 Dec 2026 01:20:23 GMT</pubDate>
   </item>
     </channel>
   </rss>

@@ -1,7 +1,7 @@
 ---
 title: Network
 draft: "false"
-publish: "false"
+publish: "true"
 ---
 As of now, my Network Consists of 3x Tp-Link Deco XE75, and A Protectli-VP1410 with OPNsense. 
 
