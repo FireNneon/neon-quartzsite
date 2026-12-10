@@ -43,10 +43,10 @@ Below you can find places I recommend checking out next & Overview of My Lab.
 | [[About-Me]]       | [[Lab/index\| Lab]]                |
 ## Contact me?
 
-|                                     |                         |
-| ----------------------------------- | ----------------------- |
-| <font color="#4f81bd">Email</font>: | contactme@firenneon.org |
-|                                     |                         |
+|                                     |                           |
+| ----------------------------------- | ------------------------- |
+| <font color="#4f81bd">Email</font>: | `contactme@firenneon.org` |
+|                                     |                           |
 ## Credits
  Theme: [Neon Alley by James S Pearson](https://github.com/james-s-pearson/neon-alle) 
  Static Site tool: [Quartz](https://quartz.jzhao.xyz/ )
