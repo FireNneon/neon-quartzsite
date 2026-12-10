@@ -11,13 +11,13 @@ publish: "true"
 
 # Overview
 
-|                                       |                                                |
-| ------------------------------------- | ---------------------------------------------- |
-| [[Lab/Incidents/index.md\|Incidents]] | The list of  Incidents  - issues and solutions |
-| [[Network]]                           |                                                |
-| [[Host]]                              |                                                |
-| [[infra]]                             |                                                |
-| [[Apps]]                              |                                                |
+|                                       |                                               |
+| ------------------------------------- | --------------------------------------------- |
+| [[Lab/Incidents/index.md\|Incidents]] | The list of  Incidents - issues and solutions |
+| [[Network]]                           |                                               |
+| [[Host]]                              |                                               |
+| [[infra]]                             |                                               |
+| [[Apps]]                              |                                               |
 
 # Hardware
 
