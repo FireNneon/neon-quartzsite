@@ -23,9 +23,9 @@ Below you can find places I recommend checking out next & Overview of My Lab.
  
  ## Skills/Overview
 
-|                                 |                                                                                         |
-| ------------------------------- | --------------------------------------------------------------------------------------- |
+
 | **Virtualization**              | Proxmox VE (VMs and LXC containers)                                                     |
+| ------------------------------- | --------------------------------------------------------------------------------------- |
 | **Linux**                       | Rocky Linux - Ubuntu - SELinux - systemd                                                |
 | **Containers**                  | Docker - Docker Compose                                                                 |
 | **Networking**                  | OPNsense - Tailscale/Headscale VPN with ACLs - Reverse proxy (Traefik/Pangolin)         |
@@ -37,16 +37,18 @@ Below you can find places I recommend checking out next & Overview of My Lab.
   
 ## Recommended Next
 
+| **Learn more about me?** | **More technical overview of my Lab?** | **Look into my past incidents and how I solved and worked through them?** |
+| ------------------------ | -------------------------------------- | ------------------------------------------------------------------------- |
+| [[About-Me]]             | [[Lab/index\| Lab]]                    | [[Lab/Incidents/index\| Incidents]]                                       |
+## Contact Me? & Socials
 
-| Deeper dive on me? | More technical overview of my Lab? |
-| ------------------ | ---------------------------------- |
-| [[About-Me]]       | [[Lab/index\| Lab]]                |
-## Contact me?
 
-|                                     |                           |
-| ----------------------------------- | ------------------------- |
-| <font color="#4f81bd">Email</font>: | `contactme@firenneon.org` |
-|                                     |                           |
+| Email    | contactme@firenneon.org                        |
+| :------- | ---------------------------------------------- |
+| Linkedin | https://www.linkedin.com/in/harold-b-58027733b |
+
 ## Credits
  Theme: [Neon Alley by James S Pearson](https://github.com/james-s-pearson/neon-alle) 
  Static Site tool: [Quartz](https://quartz.jzhao.xyz/ )
+ 
+ 

@@ -11,7 +11,9 @@ My name is **Harold Buchanan**
 
 Online I go by **FireNneon (Fire-Neon)**. In my free time I play video games, and self host in my [[Lab/index| Lab (Homelab)]].
 
- I host anything and everything I can while being secure and safe in the process. 
+I currently work in retail, stocking groceries and produce, When I'm not doing that.
+
+ I'm hosting anything and everything I can while being secure and safe in the process. 
 
 Because internet can be full of dangers. 
 
