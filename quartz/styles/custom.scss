@@ -1,42 +1,44 @@
 @use "./variables.scss" as *;
 
-footer > p:first-of-type {
-  display: none;
+footer>p:first-of-type {
+    display: none;
 }
 
-footer > p:nth-of-type(2) {
-  border-top: 1px dashed currentColor;
-  border-bottom: 1px dashed currentColor;
-  padding: 0.5rem 0;
+footer>p:nth-of-type(2) {
+    border-top: 1px dashed currentColor;
+    border-bottom: 1px dashed currentColor;
+    padding: 0.5rem 0;
 }
 
-footer > ul {
-  flex-wrap: wrap;
-  justify-content: flex-start;
-  row-gap: 0;
-  margin-top: 0.5rem;
+footer>ul {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    row-gap: 0;
+    margin-top: 0.5rem;
 }
 
-footer > ul::before {
-  content: "Personal Links:";
-  flex-basis: 100%;
+footer>ul::before {
+    content: "Personal Links:";
+    flex-basis: 100%;
 }
 
 
 @media (min-width: 1200px) {
     header .explorer {
-            // hide the "Explorer ⌄" toggle
-        & > button {
+
+        // hide the "Explorer ⌄" toggle
+        &>button {
             display: none;
         }
 
-            // lay the top-level items out in a row
+        // lay the top-level items out in a row
         & .explorer-ul {
             display: flex;
             flex-direction: row;
             gap: 1rem;
             align-items: center;
         }
+
         & .folder-outer {
             display: none;
         }
@@ -46,19 +48,21 @@ footer > ul::before {
         }
 
     }
-    
-    header .nav-file-title, header .nav-folder-title {
+
+    header .nav-file-title,
+    header .nav-folder-title {
         font-size: 16px;
     }
-    
+
     header .folder-button {
-    position: relative;
-    top: 2px;
-}
+        position: relative;
+        top: 2px;
+    }
 }
 
 @layer quartz-base {
     @media (min-width: 1200px) {
+
         header .nav-file-title,
         header .nav-folder-title {
             height: 28.8px !important;
@@ -67,5 +71,48 @@ footer > ul::before {
             padding-inline: 10px !important;
             align-items: center !important;
         }
+    }
+}
+
+// let embedded drawings be only as tall as they need
+.transclude .excalidraw-page .excalidraw-container {
+    min-height: 0;
+}
+
+// Global customize table logic
+.table-container {
+
+    & th,
+    td {
+        border: 1px solid #56a2e8;
+        padding: 0.6rem 1.2rem;
+    }
+
+    // Make Header not glow and text normal
+    & table thead tr {
+        background-color: transparent;
+        
+    }
+
+    & table thead th {
+        font-weight: normal;
+    }
+}
+
+// customize  for the table under contact me
+.el-h2:has(#contact-me--socials)+.el-table{
+    // Both rows
+    //   th, td{
+    //     font-weight: bold;
+    //   }
+
+    // the "Email" label
+    th:first-child {
+        color: #b05cc8;
+    }
+
+    // the "Linkdin" label
+    td:first-child {
+        color: #3967ff;
     }
 }

@@ -1,5 +1,0 @@
----
-title:
-aliases:
-  - About-me
----

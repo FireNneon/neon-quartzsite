@@ -64,7 +64,6 @@ plugins:
     enabled: true
     options:
       theme:
-        light: github-light
         dark: github-dark
       keepBackground: false
     order: 20
@@ -272,7 +271,7 @@ plugins:
     enabled: true
     options:
       enableInteraction: false
-      darkMode: auto
+      darkMode: dark
       exportPadding: 2
     order: 50
 layout:
@@ -287,6 +286,8 @@ layout:
         beforeBody: []
         left: []
         right: []
+    excalidraw:
+      template: default
     content: {}
     folder:
       exclude:
