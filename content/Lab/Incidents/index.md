@@ -13,17 +13,14 @@ Which most of it was because I've recently started documenting stuff more.
  Documenting is a learning curve for me, so bear with me. (lol)
 ## Issues 
 
-| Date    | Incident                                                  |
-| ------- | --------------------------------------------------------- |
-| 2026-12 | [[2026-12 Remote access lockout\| Remote access lockout]] |
-| Unknown | [[Wings Updating]]                                        |
+| Date       | Incident                                                  |
+| ---------- | --------------------------------------------------------- |
+| 2026-12-4  | [[2026-12 Remote access lockout\| Remote access lockout]] |
+| Unknown    | [[Wings Updating]]                                        |
+| 2026-12-17 |                                                           |
 
 ## Other
 
 | Date | Rocky Migration |
 | ---- | --------------- |
 |      |                 |
-
-
-<center>This text is centered.</center>
-***
